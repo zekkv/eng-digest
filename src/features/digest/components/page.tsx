@@ -102,7 +102,7 @@ export function DigestPage({ data }: { data: DigestPayload }) {
     }
     // Mount-only. Re-applying a stored selection after every revalidate would
     // overwrite the row that the reader just picked.
-    // oxlint-disable-next-line react/exhaustive-deps
+    // oxlint-disable-next-line react/exhaustive-deps, react/exhaustive-effect-dependencies
   }, []);
 
   // Persistence lives here and follows the state. Never persist inside a state updater.
