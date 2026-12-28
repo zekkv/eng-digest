@@ -9,7 +9,7 @@
         "@fontsource-variable/literata": "^5.3.1",
         "@fontsource-variable/recursive": "^5.3.1",
         "@fontsource/ibm-plex-mono": "^5.3.2",
-        "@fontsource/zilla-slab": "^5.3.1",
+        "@fontsource/zilla-slab": "^6.0.0",
         "@tailwindcss/vite": "^4.3.5",
         "@tanstack/react-router": "^1.172.1",
         "@tanstack/react-start": "^1.170.3",
@@ -139,7 +139,7 @@
 
     "@fontsource/ibm-plex-mono": ["@fontsource/ibm-plex-mono@5.3.2", "", {}, "sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w=="],
 
-    "@fontsource/zilla-slab": ["@fontsource/zilla-slab@5.3.1", "", {}, "sha512-RHiTkpkMUeO1wOKJdg6RyKcvHQdTsQoovzdnJFDTpJxmF8Qq7zmRgsEPkLAC39Ye7IASnqDckhLU41EZ3PdF0Q=="],
+    "@fontsource/zilla-slab": ["@fontsource/zilla-slab@6.0.0", "", {}, "sha512-8qntpadsrQvcVxnE0arhHHSIu1gJ2AF48IBXi0PAen6OJwb9m0lhQx/F51bXcY2ylgDnpjzPAII3V6RGlcdI1Q=="],
 
     "@isaacs/nonrecursive-glob-match": ["@isaacs/nonrecursive-glob-match@1.1.9", "", {}, "sha512-uXuV6TxU6czn7KUFnzIMwFCv4WJjOQWFViuBHIagewb5IVG4wvziEE6PIecZ68onEFrvfIRFoI1CqsQrKnC3tA=="],
 
