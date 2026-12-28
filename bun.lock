@@ -7,7 +7,7 @@
       "dependencies": {
         "@base-ui/react": "^1.10.0",
         "@fontsource-variable/literata": "^5.3.1",
-        "@fontsource-variable/recursive": "^5.3.1",
+        "@fontsource-variable/recursive": "^6.0.0",
         "@fontsource/ibm-plex-mono": "^5.3.2",
         "@fontsource/zilla-slab": "^5.3.1",
         "@tailwindcss/vite": "^4.3.5",
@@ -135,7 +135,7 @@
 
     "@fontsource-variable/literata": ["@fontsource-variable/literata@5.3.1", "", {}, "sha512-7RoXGs8zRVm1XR8YIkRrc07hTm+63elDGzMLqBpxI4k99USlITpRBhAYUK7gpl/rNY1ZrMGAdHbi9yg7omPthA=="],
 
-    "@fontsource-variable/recursive": ["@fontsource-variable/recursive@5.3.1", "", {}, "sha512-y9DBsexPQeQTUpIJ/mJf1Tap+mkylAipDpEDILrcFYhi3LHGSfS84MVxvByyfJbtkEbX+L7SI+fhycHcivaGag=="],
+    "@fontsource-variable/recursive": ["@fontsource-variable/recursive@6.0.0", "", {}, "sha512-MAIXjF+HhWcbxypvrZz1sZgvYoqXXZCvwqFIkXEuT/VxiSmk9VICUDWxy1fOFNmAWW1u4a7Ejrkhjr3GE/mQ4Q=="],
 
     "@fontsource/ibm-plex-mono": ["@fontsource/ibm-plex-mono@5.3.2", "", {}, "sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w=="],
 
